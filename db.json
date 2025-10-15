@@ -1,0 +1,215 @@
+{
+  "accounts": [
+    {
+      "accountId": "123456789",
+      "email": "camille.dupont@example.com",
+      "firstName": "Camille",
+      "lastName": "Dupont",
+      "status": "active",
+      "createdAt": "2023-11-05",
+      "lastActiveAt": "2025-10-09",
+      "phone": "+33612345678",
+      "language": "fr-FR",
+      "preferredCurrency": "EUR",
+      "marketingOptIn": true,
+      "loyaltyPoints": 1240,
+      "storeCredit": { "amount": 25.0, "currency": "EUR" },
+      "defaultBillingAddressId": "addr-123456789-bill",
+      "defaultShippingAddressId": "addr-123456789-ship",
+      "defaultPaymentMethodId": "pm-123456789-1",
+      "addresses": [
+        {
+          "addressId": "addr-123456789-bill",
+          "type": "billing",
+          "name": "Camille Dupont",
+          "line1": "12 Rue de la République",
+          "line2": null,
+          "postalCode": "69002",
+          "city": "Lyon",
+          "country": "FR",
+          "phone": "+33612345678"
+        },
+        {
+          "addressId": "addr-123456789-ship",
+          "type": "shipping",
+          "name": "Camille Dupont",
+          "line1": "12 Rue de la République",
+          "line2": "Bâtiment B",
+          "postalCode": "69002",
+          "city": "Lyon",
+          "country": "FR",
+          "phone": "+33612345678"
+        }
+      ],
+      "paymentMethods": [
+        {
+          "paymentMethodId": "pm-123456789-1",
+          "type": "card",
+          "brand": "Visa",
+          "last4": "5321",
+          "expMonth": 9,
+          "expYear": 2027,
+          "billingAddressId": "addr-123456789-bill"
+        }
+      ]
+    },
+    {
+      "accountId": "123456780",
+      "email": "hugo.martin@example.com",
+      "firstName": "Hugo",
+      "lastName": "Martin",
+      "status": "active",
+      "createdAt": "2022-06-18",
+      "lastActiveAt": "2025-09-29",
+      "phone": "+33609876543",
+      "language": "fr-FR",
+      "preferredCurrency": "EUR",
+      "marketingOptIn": false,
+      "loyaltyPoints": 360,
+      "storeCredit": { "amount": 0.0, "currency": "EUR" },
+      "defaultBillingAddressId": "addr-123456780-bill",
+      "defaultShippingAddressId": "addr-123456780-ship",
+      "defaultPaymentMethodId": "pm-123456780-1",
+      "addresses": [
+        {
+          "addressId": "addr-123456780-bill",
+          "type": "billing",
+          "name": "Hugo Martin",
+          "line1": "27 Avenue Victor Hugo",
+          "line2": null,
+          "postalCode": "75116",
+          "city": "Paris",
+          "country": "FR",
+          "phone": "+33609876543"
+        },
+        {
+          "addressId": "addr-123456780-ship",
+          "type": "shipping",
+          "name": "Hugo Martin",
+          "line1": "15 Rue Oberkampf",
+          "line2": "Appartement 4",
+          "postalCode": "75011",
+          "city": "Paris",
+          "country": "FR",
+          "phone": "+33609876543"
+        }
+      ],
+      "paymentMethods": [
+        {
+          "paymentMethodId": "pm-123456780-1",
+          "type": "card",
+          "brand": "Mastercard",
+          "last4": "8842",
+          "expMonth": 4,
+          "expYear": 2026,
+          "billingAddressId": "addr-123456780-bill"
+        }
+      ]
+    },
+    {
+      "accountId": "1000000000",
+      "email": "lea.bernard@example.com",
+      "firstName": "Léa",
+      "lastName": "Bernard",
+      "status": "active",
+      "createdAt": "2024-02-02",
+      "lastActiveAt": "2025-10-05",
+      "phone": "+33655667788",
+      "language": "fr-FR",
+      "preferredCurrency": "EUR",
+      "marketingOptIn": true,
+      "loyaltyPoints": 80,
+      "storeCredit": { "amount": 10.0, "currency": "EUR" },
+      "defaultBillingAddressId": "addr-1000000000-bill",
+      "defaultShippingAddressId": "addr-1000000000-ship",
+      "defaultPaymentMethodId": "pm-1000000000-1",
+      "addresses": [
+        {
+          "addressId": "addr-1000000000-bill",
+          "type": "billing",
+          "name": "Léa Bernard",
+          "line1": "8 Rue Sainte-Catherine",
+          "line2": null,
+          "postalCode": "33000",
+          "city": "Bordeaux",
+          "country": "FR",
+          "phone": "+33655667788"
+        },
+        {
+          "addressId": "addr-1000000000-ship",
+          "type": "shipping",
+          "name": "Léa Bernard",
+          "line1": "33 Cours de l'Intendance",
+          "line2": null,
+          "postalCode": "33000",
+          "city": "Bordeaux",
+          "country": "FR",
+          "phone": "+33655667788"
+        }
+      ],
+      "paymentMethods": [
+        {
+          "paymentMethodId": "pm-1000000000-1",
+          "type": "card",
+          "brand": "Visa",
+          "last4": "1907",
+          "expMonth": 11,
+          "expYear": 2028,
+          "billingAddressId": "addr-1000000000-bill"
+        }
+      ]
+    }
+  ],
+  "products": [
+    { "productId": "CM-500", "name": "CaffèLux Touch", "brand": "CaffèLux", "category": "coffee_machine", "attributes": { "color": "Black", "machineType": "espresso_machine" } },
+    { "productId": "CM-700", "name": "BrewMaster Pro 700", "brand": "BrewMaster", "category": "coffee_machine", "attributes": { "color": "Matte Silver", "machineType": "espresso_machine" } },
+    { "productId": "CM-300", "name": "AeroBrew Compact", "brand": "AeroBrew", "category": "coffee_machine", "attributes": { "color": "Graphite", "machineType": "drip_machine" } },
+    { "productId": "BE-1000D", "name": "Dark Roast Arabica 1kg", "brand": "RoastPeak", "category": "coffee_beans", "attributes": { "roastLevel": "dark", "weightGrams": 1000, "decaf": false } },
+    { "productId": "BE-500M", "name": "Medium Roast Blend 500g", "brand": "RoastPeak", "category": "coffee_beans", "attributes": { "roastLevel": "medium", "weightGrams": 500, "decaf": false } },
+    { "productId": "BE-500D", "name": "Decaf Espresso 500g", "brand": "RoastPeak", "category": "coffee_beans", "attributes": { "roastLevel": "dark", "weightGrams": 500, "decaf": true } }
+  ],
+  "orders": [
+    {
+      "orderId": 12341,
+      "accountId": null,
+      "orderDate": "2021-02-10",
+      "status": "inTransit",
+      "carrier": "Stellantis",
+      "trackingUrl": null,
+      "estimatedDeliveryDate": null,
+      "deliveryAppointmentDate": "2025-12-19",
+      "driverPhone": "+33 6 01 02 03 04",
+      "releaseStatus": "onTime",
+      "items": [
+        { "lineNo": 1, "productId": "CM-500", "quantity": 1, "inventoryStatus": "inStock" }
+      ]
+    },
+    {
+      "orderId": 12345,
+      "accountId": "123456789",
+      "orderDate": "2025-06-21",
+      "status": "inTransit",
+      "carrier": "DHL",
+      "trackingUrl": "https://www.dhl.com/fr-fr/home/suivi.html?tracking-id=12345&submit=1",
+      "estimatedDeliveryDate": "2025-09-12",
+      "items": [
+        { "lineNo": 1, "productId": "CM-700", "quantity": 1, "inventoryStatus": "preorder", "releaseDate": "2025-05-13" },
+        { "lineNo": 2, "productId": "BE-1000D", "quantity": 1, "inventoryStatus": "inStock", "releaseDate": "2025-04-03" }
+      ]
+    },
+    {
+      "orderId": 54321,
+      "accountId": null,
+      "orderDate": "2024-09-02",
+      "status": "shipped",
+      "carrier": "DHL",
+      "trackingUrl": null,
+      "estimatedDeliveryDate": "2024-09-15",
+      "items": [
+        { "lineNo": 1, "productId": "CM-300", "quantity": 1, "inventoryStatus": "inStock" },
+        { "lineNo": 2, "productId": "BE-500M", "quantity": 1, "inventoryStatus": "inStock" },
+        { "lineNo": 3, "productId": "BE-500D", "quantity": 1, "inventoryStatus": "inStock" }
+      ]
+    }
+  ]
+}
